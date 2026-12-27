@@ -11,9 +11,9 @@ public class DisplayInfoMixin {
             method = "<init>",
             at = @At("HEAD"),
             argsOnly = true,
-            index = 8,
-            remap = false)
-    private static boolean hdykwd$forceHidden(boolean hidden) {
+            ordinal = 2
+    )
+    private static boolean hdykwd$forceHidden(boolean bl3) {
         return true;
     }
 }
