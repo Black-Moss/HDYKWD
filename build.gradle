@@ -47,7 +47,7 @@ java {
 }
 
 tasks.named('remapJar').configure {
-    archiveFileName = "${mod_id}-${mod_version}-Fabric-${minecraft_version}.jar"
+    archiveFileName = "${mod_id}-${mod_version}-Fabric-1.21.x.jar"
 }
 
 idea {
