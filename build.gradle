@@ -12,9 +12,9 @@ apply plugin: 'net.minecraftforge.gradle'
 apply plugin: 'eclipse'
 apply plugin: 'maven-publish'
 
-version = '5.0.0'
-group = 'com.blackmoss.hdykwd'
-archivesBaseName = 'hdykwd'
+version = mod_version
+group = mod_group_id
+archivesBaseName = mod_id
 
 sourceCompatibility = targetCompatibility = compileJava.sourceCompatibility = compileJava.targetCompatibility = '1.8'
 
@@ -24,12 +24,16 @@ minecraft {
         client {
             workingDirectory project.file('run')
 
+            property 'fml.coreMods.load', 'zone.rong.mixinbooter.MixinBooterPlugin'
+
             property 'forge.logging.markers', 'SCAN,REGISTRIES,REGISTRYDUMP'
 
             property 'forge.logging.console.level', 'debug'
         }
 
         server {
+            property 'fml.coreMods.load', 'zone.rong.mixinbooter.MixinBooterPlugin'
+
             property 'forge.logging.markers', 'SCAN,REGISTRIES,REGISTRYDUMP'
 
             property 'forge.logging.console.level', 'debug'
@@ -80,7 +84,7 @@ jar {
             "Implementation-Title": name,
             "Implementation-Version": "${version}",
             "Implementation-Vendor" :"hdykwd",
-            "Implementation-Timestamp": new Date().format("yyyy-MM-dd'T'HH:mm:ssZ")
+            "Implementation-Timestamp": new Date().format("yyyy-MM-dd'T'HH:mm:ssZ"),
         ])
     }
 }
@@ -104,4 +108,8 @@ sourceSets.each {
     def dir = layout.buildDirectory.file("sourcesSets/$it.name").get().asFile
     it.output.resourcesDir = dir
     it.java.outputDir = dir
+}
+
+tasks.named('jar', Jar).configure {
+    archiveFileName = "${mod_id}-${mod_version}-Forge-${minecraft_version}.jar"
 }

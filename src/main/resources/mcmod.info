@@ -2,18 +2,16 @@
   {
     "modid": "hdykwd",
     "name": "How do you know what I done",
-    "description": "How do you know what I done?",
-    "version": "${version}",
+    "description": "Hide all advancements.",
+    "version": "5.0.0",
     "mcversion": "${mcversion}",
-    "url": "",
+    "url": "https://modrinth.com/datapack/how-do-you-know-what-i-done",
     "updateUrl": "https://modrinth.com/datapack/how-do-you-know-what-i-done",
     "authorList": [
       "Black_Moss",
       "MrSnow",
       "commonplace"
     ],
-    "logoFile": "logo.png",
-    "screenshots": [],
-    "dependencies": []
+    "logoFile": "logo.png"
   }
 ]
