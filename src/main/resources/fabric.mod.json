@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "hdykwd",
+  "version": "${version}",
+  "name": "How do you know what I done?",
+  "description": "Hide all advancements.",
+  "authors": [
+    "Black_Moss",
+    "MrSnow",
+    "commonplace"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/datapack/how-do-you-know-what-i-done",
+    "issues": "https://github.com/Black-Moss/HDYKWD/issues"
+  },
+  "license": "MIT",
+  "icon": "logo.png",
+  "environment": "*",
+  "mixins": [
+    "hdykwd.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  }
+}
