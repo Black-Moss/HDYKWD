@@ -147,5 +147,5 @@ idea {
 }
 
 tasks.named('jar', Jar).configure {
-    archiveFileName = "${mod_id}-${mod_version}-NeoForge-${minecraft_version}.jar"
+    archiveFileName = "${mod_id}-${mod_version}-NeoForge-1.21.x.jar"
 }
