@@ -69,12 +69,6 @@ dependencies {
     }
     annotationProcessor mixin
 //    modUtils.enableMixins(mixin)
-
-    // JEI
-    compileOnly "mezz.jei:jei-${minecraft_version}-common-api:${jei_version}"
-    compileOnly "mezz.jei:jei-${minecraft_version}-forge-api:${jei_version}"
-    compileOnly "mezz.jei:jei-${minecraft_version}-forge:${jei_version}"
-    runtimeOnly "mezz.jei:jei-${minecraft_version}-forge:${jei_version}"
 }
 
 jar {
