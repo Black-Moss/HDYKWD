@@ -10,6 +10,6 @@ public class HDYKWD {
     public static final String VERSION = "5.0.0";
 
     public HDYKWD() {
-        Mixins.addConfiguration("mixins.hdykwd.json");
+        Mixins.addConfiguration("hdykwd.mixins.json");
     }
 }
