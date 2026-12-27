@@ -38,7 +38,7 @@ java {
 }
 
 tasks.named('jar', Jar).configure {
-    archiveFileName = "${mod_id}-${mod_version}-Fabric-${minecraft_version}.jar"
+    archiveFileName = "${mod_id}-${mod_version}-Fabric-26.x.jar"
 }
 
 idea {
