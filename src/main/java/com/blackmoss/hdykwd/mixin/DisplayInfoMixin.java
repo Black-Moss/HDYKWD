@@ -1,6 +1,5 @@
 package com.blackmoss.hdykwd.mixin;
 
-import net.minecraft.advancements.DisplayInfo;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.ModifyVariable;
@@ -11,8 +10,8 @@ public class DisplayInfoMixin {
             method = "<init>",
             at = @At("HEAD"),
             argsOnly = true,
-            index = 8,
-            remap = false)
+            remap = false,
+            name = "hidden")
     private static boolean hdykwd$forceHidden(boolean hidden) {
         return true;
     }
